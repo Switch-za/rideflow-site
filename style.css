@@ -3,3 +3,18 @@ main{max-width:720px;margin:0 auto;padding:40px 22px 60px}
 h1{font-size:2em;margin:.2em 0}h2{font-size:1.25em;margin-top:1.8em;color:#22D3EE}
 a{color:#22D3EE}.muted{color:#9AA3B5}nav{margin-bottom:24px}nav a{margin-right:18px}
 .logo{width:96px;height:96px;border-radius:22px}
+
+/* User manual */
+figure{margin:22px 0}figure img{display:block;max-width:100%;height:auto;border-radius:16px;border:1px solid #263049}
+figure.phone img{width:260px;margin:0 auto}figure.tablet img{width:440px;margin:0 auto}
+figcaption{color:#9AA3B5;font-size:.88em;margin-top:8px;text-align:center}
+h3{font-size:1.06em;margin:1.7em 0 .3em}h2,h3{scroll-margin-top:16px}
+li{margin:.4em 0}ol,ul{padding-left:1.4em}
+.contents{background:#151B2B;border-radius:16px;padding:14px 22px;columns:2;column-gap:28px;list-style:none}
+.contents li{break-inside:avoid;margin:.3em 0}
+.note{background:#151B2B;border-left:4px solid #22D3EE;border-radius:0 12px 12px 0;padding:10px 16px}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.94em}
+th,td{text-align:left;vertical-align:top;padding:9px 12px 9px 0;border-bottom:1px solid #263049}
+@media(min-width:680px){.beside{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:30px;align-items:start}.beside figure{margin:6px 0 22px}}
+@media(max-width:480px){.contents{columns:1}}
+@media print{body{background:#fff;color:#000}h2,a{color:#000}nav{display:none}.contents,.note{background:#fff;border:1px solid #999}.muted,figcaption{color:#444}figure,li,tr{break-inside:avoid}}
