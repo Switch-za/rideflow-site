@@ -5,7 +5,7 @@
 <nav><a href="index.html">Support</a><a href="manual.html">User manual</a><a href="privacy.html">Privacy policy</a></nav>
 <h1>Hands Two Cycling user manual</h1>
 <p>Build a class from your own music, then teach it from your phone or tablet. New here? Start with <a href="#first-class">your first class</a>. It takes a few songs and a few minutes.</p>
-<p class="muted">Written for version 1.11. If you can't find a button that's described here, check for an app update.</p>
+<p class="muted">Written for version 1.12. If you can't find a button that's described here, check for an app update.</p>
 
 <ul class="contents">
 <li><a href="#first-class">Your first class</a></li>
@@ -16,6 +16,7 @@
 <li><a href="#templates">Starting from a template</a></li>
 <li><a href="#suggest">Song suggestions</a></li>
 <li><a href="#notes">Notes and BPM</a></li>
+<li><a href="#song-notes">Notes that go with a song</a></li>
 <li><a href="#trim">Trimming a song</a></li>
 <li><a href="#intervals">Interval timer</a></li>
 <li><a href="#tags">Song tags and search</a></li>
@@ -181,7 +182,7 @@
 </ol>
 <p>In class you see the current note, and the time and text of the next one.</p>
 </div>
-<figure class="phone"><img src="manual/notes.webp" width="600" height="1262" alt="Three notes for one song, at 0:00, 1:00 and 2:30"><figcaption>Notes at set times</figcaption></figure>
+<figure class="phone"><img src="manual/notes.webp" width="600" height="1262" alt="Three notes for one song, at 0:00, 1:00 and 2:30, with Keep with the song too below them"><figcaption>Notes at set times</figcaption></figure>
 </div>
 <div class="beside"><div>
 <h3>Automatic BPM</h3>
@@ -202,6 +203,18 @@
 </div>
 <figure class="phone"><img src="manual/bpm-suggest.webp" width="600" height="1262" alt="The class editor saying BPM suggested for 7 songs, with Use, half and double buttons below a song"><figcaption>A suggested BPM</figcaption></figure>
 </div>
+
+<h2 id="song-notes">Notes that go with a song</h2>
+<p>A song can have notes of its own. Whenever you add it to a class, its notes come along, so you only type them once.</p>
+<h3>Giving a song its own notes</h3>
+<ul>
+<li><b>While you write notes in a class:</b> tick <b>Keep with the song too</b> before you tap <b>Save</b>.</li>
+<li><b>From your list of songs:</b> tap <b>Add songs</b>, then <b>Songs already in Hands Two</b>. Tap the speech bubble beside a song. It's blue if the song has notes.</li>
+<li><b>Many songs at once:</b> <a href="#notes-sheet">import them from Excel</a> on a PC.</li>
+</ul>
+<h3>Changing them for one class</h3>
+<p>Each class gets its own copy. If you change the notes in a class, only that class changes. To undo that, open the notes again, tap <b>Back to the song's own notes</b> and then <b>Save</b>.</p>
+<p>It works the other way round too. If you change a song's own notes, the classes that already have the song keep the notes they have.</p>
 
 <h2 id="trim">Trimming a song</h2>
 <div class="beside"><div>
@@ -347,7 +360,7 @@
 <li>Songs that fit the segment's RPM are at the top. You can also search.</li>
 <li>Tap a song. It takes the other one's place, and the music carries on while you choose.</li>
 </ol>
-<p>If you swap the song that's playing, the new one starts right away. The interval timer and the song's first note stay, but later notes don't show.</p>
+<p>If you swap the song that's playing, the new one starts right away. The interval timer stays, and the new song brings <a href="#song-notes">its own notes</a>. If it has none, you keep the first note of the song it replaces.</p>
 <p>A swap is for this class only. Your saved class keeps its own song. Changed your mind? Tap <b>Swap</b> again and choose <b>Back to</b> the first song.</p>
 </div>
 <figure class="phone"><img src="manual/swap.webp" width="600" height="1262" alt="Swapping the next song, with songs that fit 65 RPM at the top and how much longer or shorter each one is"><figcaption>Choosing another song during class</figcaption></figure>
@@ -429,25 +442,38 @@
 <p>The Windows app is a class builder with a bigger screen and your PC's music. It's free, with no limit on saved classes. It doesn't run classes: the green button says <b>SEND TO PHONE</b> instead of START CLASS. The planner, practice run and check before class are on phones and tablets only.</p>
 <figure><img src="manual/pc-editor.webp" width="1200" height="764" alt="The class editor on a PC, with settings on the left and songs on the right"><figcaption>The class editor on a PC</figcaption></figure>
 <p>Songs play from where they are on the PC, so don't move or delete them while you still need the class.</p>
-<h3>From an Excel sheet</h3>
+<h3>A class from an Excel sheet</h3>
 <ol>
-<li>Click <b>From Excel or CSV</b>, then <b>Get the template</b>.</li>
+<li>Click <b>From Excel or CSV</b> and choose <b>A class</b>. Then click <b>Get the template</b>.</li>
 <li>Fill in one row per song. Only the song's name is needed. Segment, cue, RPM, effort, artist, BPM, notes and tags are optional. The template has an example and a guide.</li>
 <li>Save it, go back to Hands Two and click <b>Choose file</b>.</li>
 <li>Hands Two looks for each song in your music folder. Click <b>Change</b> if your music is somewhere else.</li>
 <li>Check the songs. Click <b>Yes</b> if a yellow one is right, or use its ⋮ to choose another file.</li>
 <li>Click <b>Make the class</b>. Songs that weren't found are left out.</li>
 </ol>
+<h3 id="notes-sheet">Notes for many songs from an Excel sheet</h3>
+<p>Do you have notes for your songs in another app or on paper? Type them into one sheet, and each song brings its notes along to every class you add it to.</p>
+<ol>
+<li>Click <b>From Excel or CSV</b> and choose <b>Songs and their notes</b>. Then click <b>Get the template</b>.</li>
+<li>Fill in one row per note: the song, the artist, the time in the song, such as 1:30, and the note. For more notes for the same song, leave the song's name empty on the rows below it. The artist is optional, but it helps when two songs have the same name.</li>
+<li>Save it, go back to Hands Two and click <b>Choose file</b>.</li>
+<li>Check the songs. Click <b>Yes</b> if a yellow one is right, or use its ⋮ to choose another file.</li>
+<li>Click <b>Keep these notes</b>.</li>
+</ol>
+<figure><img src="manual/pc-notes.webp" width="1200" height="764" alt="Importing songs and their notes on a PC, with one song to check and one whose notes wait until the song is added"><figcaption>Checking the songs before you keep the notes</figcaption></figure>
+<p><b>Don't have a song yet?</b> Its notes wait, and go with the song as soon as you add it to a class. The same happens with a yellow song you don't say <b>Yes</b> to. You can see which notes are waiting when you choose <b>Songs and their notes</b> again.</p>
+<p>If a song already has notes of its own, the ones in the sheet replace them. To get the notes onto your phone or tablet, <a href="#send">send a class</a> and tick <b>Send all my song notes too</b>.</p>
 
 <h2 id="send">Sending classes between your devices</h2>
-<p>You can send classes between phones, tablets and PCs, in any direction. The songs go along, with their artists, interval timers and tags. Both devices must be on the same Wi-Fi.</p>
+<p>You can send classes between phones, tablets and PCs, in any direction. The songs go along, with their artists, own notes, interval timers and tags. Both devices must be on the same Wi-Fi.</p>
 <ol>
 <li>On the device that <b>gets</b> the class, tap <b>Devices</b>, then <b>Receive classes</b>. It shows an address and a PIN. Keep that screen open.</li>
 <li>On the device that <b>has</b> the class, tap the class's ⋮ and choose <b>Send to device</b>. To send everything, tap <b>Devices</b>, then <b>Send all my classes</b>.</li>
 <li>Type the address and the PIN, then tap <b>Send</b>.</li>
 </ol>
-<figure><img src="manual/pc-send.webp" width="1200" height="764" alt="The Send window on a PC, with boxes for the address and the PIN"><figcaption>Type the address and PIN that the other device shows</figcaption></figure>
+<figure><img src="manual/pc-send.webp" width="1200" height="764" alt="The Send window on a PC, with boxes for the address and the PIN, and Send all my song notes too"><figcaption>Type the address and PIN that the other device shows</figcaption></figure>
 <p>To take your <a href="#history">class history</a>, ratings and notes along, tick <b>Send my class history too</b> before you tap Send. The other device asks before it adds them. Use this for your own devices, and leave it off when you send a class to a colleague.</p>
+<p>To take along the notes of <b>all</b> your songs, not only those in the class, tick <b>Send all my song notes too</b>. You only see it if you have songs with <a href="#song-notes">notes of their own</a>. Notes for songs the other device doesn't have yet wait there until you add the song. If both devices have notes for a song, the ones changed last are kept.</p>
 <p>If the class was also changed on the other device, it asks what to do. <b>Keep both</b> is the safe choice.</p>
 <ul>
 <li><b>iPhone and iPad:</b> if you're asked to find devices on your network, tap <b>Allow</b>.</li>
@@ -474,7 +500,7 @@
 
 <h2 id="backup">Backing up and restoring</h2>
 <div class="beside"><div>
-<p>A backup is one file with all your classes and their songs, your own templates, your class history and your planned classes. Make one before you change phones or delete the app, because the songs kept inside Hands Two go when the app is deleted.</p>
+<p>A backup is one file with all your classes and their songs, the notes that go with your songs, your own templates, your class history and your planned classes. Make one before you change phones or delete the app, because the songs kept inside Hands Two go when the app is deleted.</p>
 <h3>Make a backup</h3>
 <ol>
 <li>Tap <b>Devices</b>, then <b>Back up or restore</b>.</li>
