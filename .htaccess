@@ -1,0 +1,9 @@
+# Only used when the site runs on Apache/cPanel hosting. GitHub Pages ignores it.
+
+# Stop rewrite rules from a parent folder's site applying here.
+RewriteEngine On
+
+# Keep the git folder and repository notes off the web.
+RewriteRule ^(\.git|README\.md)(/|$) - [F,L]
+
+DirectoryIndex index.html
